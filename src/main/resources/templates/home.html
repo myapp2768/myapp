@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>我的软件系统</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .header { background: #007bff; color: white; padding: 20px; }
+        .content { margin: 20px 0; }
+    </style>
+</head>
+<body>
+<div class="header">
+    <h1>我的软件系统</h1>
+</div>
+
+<div class="content">
+    <p th:text="${message}">欢迎消息</p>
+    <p>这是一个基础的软件系统框架，后续可以在这里添加更多功能。</p>
+</div>
+
+<div class="footer">
+    <p>© 2024 我的软件系统</p>
+</div>
+</body>
+</html>
